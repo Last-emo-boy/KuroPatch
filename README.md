@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white" alt="Vite 6" />
-  <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License" />
+  <img src="https://img.shields.io/badge/License-MITNC--1.0-green" alt="MITNC-1.0" />
 </p>
 
 <p align="center">
@@ -280,7 +280,7 @@ npm run clean              # Remove dist/
 
 - **No backend server** — AI API calls are made directly from your browser
 - **No data collection** — your API key and conversations stay in local Chrome storage
-- **Open source** — inspect every line of code yourself
+- **Source available** — inspect every line of code yourself
 - **Permissions are scoped**: `activeTab` for current tab only, `debugger` for network capture, `scripting` for content script injection
 
 ---
@@ -315,4 +315,4 @@ Contributions are welcome! Feel free to:
 
 ## 📄 License
 
-MIT License — see [LICENSE](LICENSE) for details.
+MITNC-1.0 — see [LICENSE](LICENSE) for details.
